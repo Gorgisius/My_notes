@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Funnel Sans', sans-serif;
+    box-sizing: border-box;
+}
+html {
+    height: 100%;
+}
+body{
+    padding: 10px;
+    background: linear-gradient(135deg, #434343 0%, #000000 100%);
+}
+.buttons{
+    width: 100%;
+    max-width: 500px;
+    background: rgb(240,240,240);
+    margin: 10px auto 20px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+h1{
+    color: black;
+    margin-bottom: 20px;
+}
+#new-note{
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    background: rgb(117, 117, 117);
+    color: white;
+    cursor: pointer;
+}
+#new-note:hover{
+    background: rgb(85, 85, 85);
+}
+
+
+
+#notes-container{
+    margin: 0 20px;
+    border-radius: 10px;
+    overflow-y: auto;
+}
+#notes-container:after{
+    content: '';
+    display: block;
+    clear: both;
+}
+
+.note{
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    
+    padding: 1rem;
+    max-width: 500px;
+}
+.note:hover{
+    box-shadow: 3px 3px rgba(51, 51, 51, 0.7) inset;
+    /* cursor: move; */
+}
+/* .note.is-dragging,
+.grid-item.is-positioning-post-drag{
+    z-index: 2;
+}
+
+.packery-drop-placeholder {
+  outline: 3px dashed hsla(0, 0%, 100%, 0.5);
+  outline-offset: -6px;
+  -webkit-transition: -webkit-transform 0.2s;
+          transition: transform 0.2s;
+} */
+.delete, .edit{
+    border: none;
+    padding: 5px 10px;
+    border-radius: 10px;
+    background: rgb(117, 117, 117);
+    color: white;
+    cursor: pointer;
+}
+
+#edit-note {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    z-index: 100;
+    border: 1px solid black;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+#note-title {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 10px;
+    width: 200px;
+    color: black;
+}
+#note-content {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 10px;
+    min-width: 300px; min-height: 200px;
+    resize: none;
+    color: black;
+}
+#overlay  {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 99;
+}
+#finish-note, #close-note {
+    border: none;
+    padding: 5px 10px;
+    border-radius: 10px;
+    background: rgb(117, 117, 117);
+    color: white;
+    cursor: pointer;
+    margin-right: 5px;
+}

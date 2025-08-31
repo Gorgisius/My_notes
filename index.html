@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>My Notes</title>
+</head>
+<body>
+        <div class="buttons">
+            <h1>My Notes</h1>
+            <button id="new-note">New Note</button>
+        </div>
+        <div id="edit-note">
+            <input type="text" id="note-title" placeholder="Your Title">
+            <textarea rows="1" id="note-content" placeholder="Your content..."></textarea>
+            <button id="finish-note">Ok</button>
+            <button id="close-note">Close</button>
+        </div>
+
+        <div id="overlay"></div>
+        <div id="notes-container" class="grid">
+            
+        </div>
+</body>
+
+
+    <script src="https://unpkg.com/packery@2.1.2/dist/packery.pkgd.min.js"></script>
+    <script src="https://unpkg.com/draggabilly@3.0.0/dist/draggabilly.pkgd.min.js"></script>
+    <script src="script.js"></script>
+
+</html>
