@@ -16,7 +16,7 @@ body{
     max-width: 500px;
     background: rgb(240,240,240);
     margin: 10px auto 20px;
-    padding: 20px;
+    padding: 10px;
     border-radius: 10px;
     text-align: center;
 }
@@ -32,6 +32,7 @@ h1{
     background: rgb(117, 117, 117);
     color: white;
     cursor: pointer;
+    margin-right: 10px;
 }
 #new-note:hover{
     background: rgb(85, 85, 85);
@@ -125,4 +126,8 @@ h1{
     color: white;
     cursor: pointer;
     margin-right: 5px;
+}
+
+#search-note {
+    font-size: 16px;
 }
